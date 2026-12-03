@@ -2,8 +2,6 @@
 
 BBB SmartStaff ist ein prototypisches, datenbasiertes Personalplanungs-System für Berliner Schwimmbäder. Es verbindet Besucherprognosen, Berliner Kalender- und Wetterdaten, Personalbedarfsregeln, mathematische Dienstplanoptimierung und operative Steuerung zu einem durchgängigen Entscheidungsmodell.
 
-[Dokumentation als PDF herunterladen](pdf/BBB_SmartStaff_Dokumentation.pdf)
-
 Das System berücksichtigt insbesondere:
 
 - saisonale und schulferienabhängige Öffnungszeiten,
