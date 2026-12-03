@@ -1,8 +1,12 @@
 [project]
 site_url = "https://olebo.github.io/bbb_smartstaff_site/"
 site_name = "BBB SmartStaff Documentation"
-# site_description = "Your project description"
-# site_author = "Your name"
+site_description = "Documentation for the prototype data-driven staffing system for Berlin swimming pools."
+site_author = "Olaf Bochmann"
+extra_javascript = [
+  "javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
 
 # copyright = "Copyright &copy; 2026 Olaf Bochmann"
 
